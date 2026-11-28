@@ -1,0 +1,3 @@
+# 运行本身零依赖，只用 Python 标准库（tkinter + json）
+# 下面的包仅用于打包成独立的 .exe
+pyinstaller>=6.0

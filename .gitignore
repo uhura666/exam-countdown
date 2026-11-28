@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller 产物
+build/
+dist/
+*.manifest
+
+# 运行时数据（含个人计划/考试日期，不入库）
+plans.json
+config.json
+plans_backup_*.json
+config_backup_*.json
+*_backup_*.py
+
+# 编辑器
+.vscode/
+.idea/
