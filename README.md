@@ -4,6 +4,10 @@
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue) ![tkinter](https://img.shields.io/badge/GUI-tkinter-informational) ![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey)
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="界面截图" width="430">
+</p>
+
 ## 功能
 
 - **考试倒计时**：居中显示「距离 X 年 X 月 X 日 期末考试还有 N 天」，最后 7 天自动变红
@@ -11,6 +15,10 @@
 - **每日计划本**：输入一条计划 → 「添加计划」入列表并落盘；选中一条 → 「删除选中」；内容存在 `plans.json`
 - **数据本地化**：`config.json` / `plans.json` 就在程序旁边，打包成 exe 后也一样（会跟着 exe 走，而不是临时解压目录）
 - **单文件 exe**：PyInstaller 打包，双击即用，不需要装 Python
+
+## 下载
+
+不想装 Python：直接到 [Releases](https://github.com/uhura666/exam-countdown/releases/latest) 下 `ExamCountdown-v1.0.0.exe`，解压即用。
 
 ## 运行
 
@@ -60,6 +68,7 @@ pyinstaller "期末倒计时.spec"
 ├── app.ico             # 窗口 / exe 图标
 ├── 期末倒计时.spec      # PyInstaller 打包配置
 ├── requirements.txt    # 打包依赖（运行时零依赖）
+├── docs/screenshot.png # README 里的界面截图
 └── .gitignore          # 忽略 build/ dist/ 与个人数据
 ```
 
